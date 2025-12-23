@@ -85,6 +85,8 @@ python app.py
 
 ## 📸 Screen Preview
 
-![alt text](image.png)
+<img width="1459" height="646" alt="image" src="https://github.com/user-attachments/assets/daa206d2-f737-4070-a4b2-5412222c43dd" />
+
+
 
 Developed by Aroosh Datta....
